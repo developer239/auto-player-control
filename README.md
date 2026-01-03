@@ -46,3 +46,87 @@ Auto Player Control also deconstructs trees, rocks, fish, and marked entities wh
 ## Links
 
 - [Factorio Mod Portal](https://mods.factorio.com/mod/auto-player-control)
+
+---
+
+## Development & Deployment
+
+### Deploying to Factorio Mod Portal
+
+**Prerequisites:**
+- Ensure `thumbnail.png` (144x144px) exists in project root
+- Update version in `info.json`
+- Update `changelog.txt` with new version entry
+
+**Steps:**
+
+1. **Create versioned folder:**
+   ```bash
+   # In project root, create a folder named: auto-player-control_X.Y.Z
+   # Example for version 0.2.0:
+   mkdir auto-player-control_0.2.0
+   ```
+
+2. **Copy mod files:**
+   ```bash
+   # Copy all files EXCEPT:
+   # - .git/
+   # - .gitignore
+   # - .idea/
+   # - LICENSE
+   # - Any other development-only files
+   
+   # Copy these files into the versioned folder:
+   # - control.lua
+   # - data.lua
+   # - settings.lua
+   # - info.json
+   # - thumbnail.png
+   # - changelog.txt
+   # - README.md (optional)
+   # - locale/ (entire directory)
+   # - scripts/ (entire directory)
+   ```
+
+3. **Create the zip package:**
+   ```bash
+   # From parent directory of the versioned folder:
+   zip -r auto-player-control_0.2.0.zip auto-player-control_0.2.0
+   ```
+
+4. **Verify the package:**
+   ```bash
+   # Check the zip structure:
+   unzip -l auto-player-control_0.2.0.zip | head -20
+   
+   # Should show:
+   # auto-player-control_0.2.0/info.json
+   # auto-player-control_0.2.0/control.lua
+   # auto-player-control_0.2.0/thumbnail.png
+   # etc.
+   ```
+
+5. **Upload to Factorio Mod Portal:**
+   - Login at https://mods.factorio.com/
+   - Click "Upload mod" (or "Upload new version" for updates)
+   - Select the zip file
+   - Fill in mod details (category, tags, license)
+   - Paste BBCode description from `mod-portal-description.txt`
+   - Add screenshots (recommended)
+   - Publish
+
+6. **Cleanup:**
+   ```bash
+   # Remove temporary files:
+   rm -rf auto-player-control_0.2.0
+   ```
+
+**Important Notes:**
+- Zip filename MUST match pattern: `modname_version.zip`
+- Folder inside zip MUST match pattern: `modname_version/`
+- Version in `info.json` MUST match the zip/folder names
+- Thumbnail must be exactly `thumbnail.png` (case-sensitive)
+
+### Mod Portal Description
+
+The file `mod-portal-description.txt` contains the BBCode-formatted description for the Factorio Mod Portal. This file is for reference only and should not be included in the mod package.
