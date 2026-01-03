@@ -1,4 +1,4 @@
--- Companion mod deconstruction module
+-- Auto Player Control mod deconstruction module
 -- Handles detection and execution of entity deconstruction
 
 local Util = require("scripts.util")

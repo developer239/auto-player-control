@@ -1,4 +1,4 @@
--- Companion mod ghost building module
+-- Auto Player Control mod ghost building module
 -- Handles ghost detection, buildability checking, and auto-building
 
 local Util = require("scripts.util")

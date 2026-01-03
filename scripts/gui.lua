@@ -1,4 +1,4 @@
--- Companion mod GUI module
+-- Auto Player Control mod GUI module
 -- Handles shortcut toggle logic
 
 local Constants = require("scripts.constants")

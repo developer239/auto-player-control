@@ -1,4 +1,4 @@
--- Companion mod constants and configuration
+-- Auto Player Control mod constants and configuration
 -- Reads from mod settings when available, falls back to defaults
 
 local Constants = {}

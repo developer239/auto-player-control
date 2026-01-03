@@ -1,4 +1,4 @@
--- Companion mod settings
+-- Auto Player Control mod settings
 -- User-configurable options accessible via Mod Settings menu
 
 data:extend({

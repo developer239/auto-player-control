@@ -1,4 +1,4 @@
--- Companion mod visualization module
+-- Auto Player Control mod visualization module
 -- Handles rendering: build radius circle and missing resource indicators
 
 local Constants = require("scripts.constants")

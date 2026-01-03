@@ -1,4 +1,4 @@
--- Companion mod utility functions
+-- Auto Player Control mod utility functions
 -- Pure functions with no side effects or game state dependencies
 
 local Util = {}

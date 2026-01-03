@@ -1,4 +1,4 @@
--- Companion mod data stage
+-- Auto Player Control mod data stage
 -- Defines prototypes for shortcuts and custom inputs
 
 data:extend({

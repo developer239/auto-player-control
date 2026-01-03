@@ -1,4 +1,4 @@
--- Companion mod tick handler module
+-- Auto Player Control mod tick handler module
 -- Main game loop for auto-building and deconstruction
 
 local Constants = require("scripts.constants")

@@ -1,4 +1,4 @@
--- Companion mod state management
+-- Auto Player Control mod state management
 -- Handles player state initialization and lifecycle hooks
 
 local State = {}

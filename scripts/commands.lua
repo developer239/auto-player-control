@@ -1,4 +1,4 @@
--- Companion mod console commands
+-- Auto Player Control mod console commands
 -- Utility commands for the mod
 
 local Commands = {}
