@@ -1,0 +1,30 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.2.0
+Date: 2026-01-03
+  Features:
+    - Added shortcut bar button (construction robot icon) to toggle Companion on/off
+    - Added keyboard shortcut (Shift + C) to toggle Companion
+    - Added rich tooltip with feature description
+    - Added "Show missing material indicators" setting to toggle red overlay on unbuildable ghosts
+  Changes:
+    - Replaced top-left GUI button with shortcut bar integration
+    - Changed ghost indicator from red circle to red rectangle overlay covering the entire ghost
+    - Renamed ghost indicator setting to "Show missing material indicators"
+    - Improved tooltip formatting with feature list
+  Bugfixes:
+    - Fixed ghost indicator rendering at wrong position (now properly follows ghost entity)
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-01-02
+  Features:
+    - Initial release
+    - Automatic ghost construction within player's build range
+    - Automatic deconstruction of marked entities within player's build range
+    - Build radius visualization (green circle around player)
+    - Missing resource indicators for unbuildable ghosts (red circles)
+    - Flying text feedback for construction and deconstruction
+    - Configurable build rate, visualization rate, and deconstruction delay
+    - Toggle button in top-left corner to enable/disable
+    - Per-player state (multiplayer compatible)
+  Info:
+    - Requires Factorio 2.0 or later
